@@ -466,3 +466,13 @@ a.project-card:hover .project-photo img { transform: scale(1.04); }
 .skill-group h3 { margin: 0 0 4px; font: 700 16px/1.25 var(--display); letter-spacing: -.02em; }
 .skill-group .skill-list { margin: 12px 0 0; }
 @media (max-width: 620px) { .skill-groups { grid-template-columns: 1fr; gap: 10px; } .skill-group { padding: 15px; } }
+
+.results-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding-top:2rem;padding-bottom:2rem}
+.results-strip div{border-top:3px solid currentColor;padding-top:.75rem}
+.results-strip strong{display:block;font-size:2rem;line-height:1}
+.results-strip span{opacity:.75}
+.case-studies{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:0 0 2rem}
+.case-studies article{border:1px solid rgba(128,128,128,.35);border-radius:14px;padding:1.1rem}
+.case-studies span{font-size:.75rem;letter-spacing:.08em;opacity:.75}
+.case-studies h3{margin:.6rem 0}
+@media(max-width:760px){.results-strip{grid-template-columns:repeat(2,1fr)}.case-studies{grid-template-columns:1fr}}
