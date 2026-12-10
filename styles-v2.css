@@ -458,3 +458,11 @@ a.project-card:hover .project-photo img { transform: scale(1.04); }
   .dvara-gallery img { height: 118px; }
   .interest-grid { grid-template-columns: 1fr; }
 }
+
+
+/* Grouped skills */
+.skill-groups { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; margin-top: 24px; }
+.skill-group { padding: 18px; border: 1px solid rgba(22,28,38,.09); border-radius: 16px; background: #fff; }
+.skill-group h3 { margin: 0 0 4px; font: 700 16px/1.25 var(--display); letter-spacing: -.02em; }
+.skill-group .skill-list { margin: 12px 0 0; }
+@media (max-width: 620px) { .skill-groups { grid-template-columns: 1fr; gap: 10px; } .skill-group { padding: 15px; } }
