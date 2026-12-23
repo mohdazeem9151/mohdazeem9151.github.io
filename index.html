@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles-v2.css?v=20261223-personal">
+  <link rel="stylesheet" href="styles-v2.css?v=20261223-motion">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -515,6 +515,17 @@
         photo.addEventListener('keydown', (event) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); open(); } });
       });
     });
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+      document.body.classList.add('js-motion');
+      const revealItems = document.querySelectorAll('.section-heading, .experience-card, .interest-card, .project-card, .skill-group, .case-studies article, .education-item, .connect-card, .about-layout, .app-layout');
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) { entry.target.classList.add('is-visible'); revealObserver.unobserve(entry.target); }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      revealItems.forEach((item, index) => { item.classList.add('reveal'); item.style.transitionDelay = `${Math.min(index % 4, 3) * 60}ms`; revealObserver.observe(item); });
+    }
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
 </body>
