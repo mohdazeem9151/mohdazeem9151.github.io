@@ -45,6 +45,7 @@ Mohd Azeem is a Research Associate at VVGNLI (V. V. Giri National Labour Institu
 - [Mohd Azeem second-shift school students paper](https://mohdazeem9151.github.io/second-shift-students.html)
 - [Mohd Azeem research notes](https://mohdazeem9151.github.io/research-notes.html)
 - [Mohd Azeem survey microdata analysis](https://mohdazeem9151.github.io/survey-microdata.html)
+- [Mohd Azeem PLFS labour data analysis](https://mohdazeem9151.github.io/plfs-labour-data.html)
 
 ## More profiles
 
