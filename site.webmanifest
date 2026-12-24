@@ -1,0 +1,14 @@
+{
+  "name": "Mohd Azeem — Research Portfolio",
+  "short_name": "Mohd Azeem",
+  "description": "Mohd Azeem, VVGNLI Research Associate and FERAL CAFE Part-time Consultant: labour research, survey microdata and data analysis.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#123c2b",
+  "lang": "en-IN",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
