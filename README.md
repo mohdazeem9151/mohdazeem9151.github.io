@@ -46,6 +46,7 @@ Mohd Azeem is a Research Associate at VVGNLI (V. V. Giri National Labour Institu
 - [Mohd Azeem research notes](https://mohdazeem9151.github.io/research-notes.html)
 - [Mohd Azeem survey microdata analysis](https://mohdazeem9151.github.io/survey-microdata.html)
 - [Mohd Azeem PLFS labour data analysis](https://mohdazeem9151.github.io/plfs-labour-data.html)
+- [Mohd Azeem Digital Society dissertation](https://mohdazeem9151.github.io/digital-society-dissertation.html)
 
 ## More profiles
 
