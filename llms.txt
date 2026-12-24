@@ -8,6 +8,7 @@ Mohd Azeem is a VVGNLI Research Associate and Part-time Consultant at FERAL (Fou
 - Research notes: https://mohdazeem9151.github.io/research-notes.html
 - Survey microdata: https://mohdazeem9151.github.io/survey-microdata.html
 - PLFS labour data: https://mohdazeem9151.github.io/plfs-labour-data.html
+- Digital Society dissertation: https://mohdazeem9151.github.io/digital-society-dissertation.html
 - FERAL CAFE: https://mohdazeem9151.github.io/feral-cafe.html
 - VVGNLI Labour Codes: https://mohdazeem9151.github.io/vvgnli-labour-codes.html
 - Dvara KhetScore: https://mohdazeem9151.github.io/dvara-khetscore.html
