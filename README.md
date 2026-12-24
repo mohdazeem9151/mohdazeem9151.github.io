@@ -66,3 +66,5 @@ Mohd Azeem is a Research Associate at VVGNLI (V. V. Giri National Labour Institu
 - [Behance](https://www.behance.net/mohdazeem11)
 - [Indie Hackers](https://www.indiehackers.com/mohdazeem9151)
 - [OSF](https://osf.io/wxen3/)
+- [Linktree](https://linktr.ee/mohdazeem9151)
+- [CodePen](https://codepen.io/mohdazeem9151)
